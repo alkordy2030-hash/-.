@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    background-color: #051810;
+    color: #FFFFFF;
+    background-image: 
+      radial-gradient(circle at 50% 0%, rgba(13, 59, 39, 0.6) 0%, rgba(5, 24, 16, 0.95) 70%),
+      radial-gradient(circle at 10% 20%, rgba(197, 160, 89, 0.05) 0%, transparent 40%);
+    background-attachment: fixed;
+  }
+
+  .font-quran {
+    font-family: 'Amiri', serif;
+  }
+
+  .font-display {
+    font-family: 'Playfair Display', 'Cairo', serif;
+  }
+}
+
+/* Custom Scrollbar for Luxury Emerald & Gold Theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #051810;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0E3D2A;
+  border: 1px solid #C5A059;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}
+
+/* Gold Gradient & Utility Classes */
+.gold-text {
+  background: linear-gradient(135deg, #FFF1C5 0%, #D4AF37 50%, #A3803C 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border {
+  border-color: #C5A059;
+}
+
+.gold-bg-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #C5A059 50%, #9A7730 100%);
+}
+
+.emerald-card-gradient {
+  background: linear-gradient(180deg, #0D3525 0%, #082217 100%);
+}
+
+.emerald-header-gradient {
+  background: linear-gradient(180deg, #0A291D 0%, #061A11 100%);
+}
+
+/* Islamic Arch Outline Effect */
+.islamic-card {
+  background: linear-gradient(180deg, #0C3122 0%, #071F15 100%);
+  border: 1px solid rgba(197, 160, 89, 0.35);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Pulse Glow Effect for SOS/Highlight */
+@keyframes goldPulse {
+  0%, 100% { box-shadow: 0 0 15px rgba(212, 175, 55, 0.25); }
+  50% { box-shadow: 0 0 25px rgba(212, 175, 55, 0.6); }
+}
+
+.gold-glow {
+  animation: goldPulse 3s infinite ease-in-out;
+}
+

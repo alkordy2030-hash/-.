@@ -1,0 +1,11 @@
+{
+  "name": "Remix: عرفات - رفيق ضيوف الرحمن الذكي",
+  "description": " أول منصه ذكيه عالميه لخدمه ضيوف الرحمن\nوزوار الحرمين الشريفين",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

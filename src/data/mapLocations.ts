@@ -1,0 +1,238 @@
+import { MapLocation } from '../types';
+
+export const MAP_LOCATIONS: MapLocation[] = [
+  // --- MAKKAH AL-MUKARRAMAH LOCATIONS ---
+  {
+    id: 'kaaba',
+    city: 'makkah',
+    nameAr: 'الكعبة المشرفة وصحن المطاف',
+    nameEn: 'Holy Kaaba & Mataf Courtyard',
+    category: 'haram',
+    latitude: 21.4225,
+    longitude: 39.8262,
+    descriptionAr: 'قبلة المسلمين وقرة أعين المؤمنين، يبدأ الطواف من الخط الأخضر المحاذي للحجر الأسود.',
+    descriptionEn: 'The Qibla of Muslims. Tawaf starts at the green light aligned with the Black Stone.',
+    adviceAr: 'تجنب أوقات الازدحام الشديد بعد الصلوات المفروضة بـ 30 دقيقة.',
+    adviceEn: 'Avoid extreme peak times 30 mins after congregational prayers.'
+  },
+  {
+    id: 'safa-marwah',
+    city: 'makkah',
+    nameAr: 'المسعى (الصفا والمروة)',
+    nameEn: 'Sa\'i Gallery (Safa & Marwah)',
+    category: 'haram',
+    latitude: 21.4230,
+    longitude: 39.8270,
+    descriptionAr: 'مسار السعي المكون من 7 أشواط ابتداءً من الصفا وانهاءً بالمروة.',
+    descriptionEn: 'The 7-round Sa\'i path starting from Safa and concluding at Marwah.',
+    adviceAr: 'توجد عربات كهربائية مجانية وكهربائية بمقابل بالدور الثاني للمسعى.',
+    adviceEn: 'Electric wheelchairs available on the second floor.'
+  },
+  {
+    id: 'gate-king-abdulaziz',
+    city: 'makkah',
+    nameAr: 'باب الملك عبد العزيز (باب 1)',
+    nameEn: 'King Abdulaziz Gate (Gate 1)',
+    category: 'gateway',
+    latitude: 21.4210,
+    longitude: 39.8258,
+    descriptionAr: 'المدخل الرئيسي الجنوبي للحرم المكي الشريف المؤدي لمبنى التوسعة والمطاف.',
+    descriptionEn: 'Main southern entrance to the Grand Mosque leading directly to Mataf.',
+    adviceAr: 'معلم بارز جداً للالتقاء بالمجموعات أو كبار السن.',
+    adviceEn: 'Prominent landmark for meeting group members or elders.'
+  },
+  {
+    id: 'gate-king-fahd',
+    city: 'makkah',
+    nameAr: 'باب الملك فهد (باب 79)',
+    nameEn: 'King Fahd Gate (Gate 79)',
+    category: 'gateway',
+    latitude: 21.4218,
+    longitude: 39.8242,
+    descriptionAr: 'من أكبر الأبواب المؤدية إلى توسعة الملك فهد والدور الأول والسطح.',
+    descriptionEn: 'Major gate leading to King Fahd expansion, first floor, and roof.'
+  },
+  {
+    id: 'station-haramain-makkah',
+    city: 'makkah',
+    nameAr: 'محطة قطار الحرمين - مكة الرصيفة',
+    nameEn: 'Haramain High Speed Rail - Makkah',
+    category: 'transport',
+    latitude: 21.4180,
+    longitude: 39.7890,
+    descriptionAr: 'محطة القطار السريع الرابطة بين مكة المكرمة وجدة والمدينة المنورة.',
+    descriptionEn: 'High-speed rail connecting Makkah, Jeddah (Airport), and Madinah.',
+    adviceAr: 'احرص على التواجد قبل الرحلة بـ 45 دقيقة مع الأمتعة المسموحة.',
+    adviceEn: 'Arrive 45 mins prior to departure with allowed luggage dimensions.'
+  },
+  {
+    id: 'arafat-mount',
+    city: 'makkah',
+    nameAr: 'جبل الرحمة - عرفات',
+    nameEn: 'Mount Arafat (Jabal ar-Rahmah)',
+    category: 'landmark',
+    latitude: 21.3548,
+    longitude: 39.9841,
+    descriptionAr: 'المشعر العظيم الذي هو ركن الحج الأعظم، يتواجد فيه الحجاج يوم 9 ذو الحجة.',
+    descriptionEn: 'The core pillar of Hajj where pilgrims assemble on the 9th of Dhul Hijjah.',
+    adviceAr: 'الوقوف بأي جزء داخل حدود عرفات يجزئ، وليس بالضرورة صعود الجبل.',
+    adviceEn: 'Standing anywhere within Arafat boundaries fulfills the pillar.'
+  },
+  {
+    id: 'muzdalifah',
+    city: 'makkah',
+    nameAr: 'مشعر مزدلفة',
+    nameEn: 'Muzdalifah Plain',
+    category: 'landmark',
+    latitude: 21.3892,
+    longitude: 39.9360,
+    descriptionAr: 'المبيت بمزدلفة بعد الإفاضة من عرفات وجمع الجمار لرمي الجمرات.',
+    descriptionEn: 'Overnight stay after Arafat departure and collection of pebbles for Jamarat.'
+  },
+  {
+    id: 'mina-tents',
+    city: 'makkah',
+    nameAr: 'مخيمات منى ورمي الجمرات',
+    nameEn: 'Mina Tents & Jamarat Bridge',
+    category: 'camp',
+    latitude: 21.4133,
+    longitude: 39.8732,
+    descriptionAr: 'مدينة الخيام المطورة والمبيت فيها أيام التشريق مع جسر الجمرات الحديث.',
+    descriptionEn: 'Fireproof tent city for stay during Tashreeq days and Jamarat stoning.',
+    adviceAr: 'تأكد من رقم مربع المخيم وسوار المعصم للعودة بسهولة.',
+    adviceEn: 'Check tent square number and wristband for seamless navigation.'
+  },
+  {
+    id: 'health-center-makkah',
+    city: 'makkah',
+    nameAr: 'المركز الصحي للطوارئ بالحرم المكي',
+    nameEn: 'Makkah Haram Emergency Health Center',
+    category: 'health',
+    latitude: 21.4235,
+    longitude: 39.8250,
+    descriptionAr: 'رعاية صحية مجانية متكاملة 24/7 داخل الحرم لحالات الإجهاد والإصابات.',
+    descriptionEn: 'Free 24/7 integrated emergency healthcare inside the Haram.'
+  },
+
+  // --- MADINAH AL-MUNAWWARAH LOCATIONS ---
+  {
+    id: 'prophet-mosque',
+    city: 'madinah',
+    nameAr: 'المسجد النبوي الشريف وصحن الساحات',
+    nameEn: 'The Prophet\'s Mosque & Plazas',
+    category: 'haram',
+    latitude: 24.4672,
+    longitude: 39.6112,
+    descriptionAr: 'مسجد رسول الله ﷺ والقبلة، والمواجهة الشريفة والسلام على النبي ﷺ وصاحبيه أبي بكر وعمر.',
+    descriptionEn: 'The Holy Mosque of Prophet Muhammad (pbuh), Sacred Chamber, and Plazas.',
+    adviceAr: 'تفتح الساحات والمسجد 24 ساعة، مع الالتزام بالهدوء والسكينة أثناء السلام.',
+    adviceEn: 'Open 24/7. Maintain solemnity when greeting the Prophet (pbuh).'
+  },
+  {
+    id: 'rawdah-sharifah',
+    city: 'madinah',
+    nameAr: 'الروضة الشريفة (روضة من رياض الجنة)',
+    nameEn: 'Rawdah ash-Sharifah',
+    category: 'haram',
+    latitude: 24.4675,
+    longitude: 39.6115,
+    descriptionAr: 'المكان الواقع بين بيت النبي ﷺ ومنبره الشريف، الصلاة فيها بـ ألف صلاة.',
+    descriptionEn: 'The area between the Prophet\'s house and pulpit, described as a garden of Paradise.',
+    adviceAr: 'يلزم الحصول على تصريح رسمي مسبق مفعّل عبر تطبيق نسك (Nusuk).',
+    adviceEn: 'Pre-booked official permit via Nusuk app is strictly required for entry.'
+  },
+  {
+    id: 'baqi-cemetery',
+    city: 'madinah',
+    nameAr: 'مقبرة البقيع (بقيع الغرقد)',
+    nameEn: 'Al-Baqi Cemetery',
+    category: 'landmark',
+    latitude: 24.4660,
+    longitude: 39.6140,
+    descriptionAr: 'المقبرة الرئيسية لأهل المدينة والمثوى الأخير لأكثر من 10,000 من صحابة الرسول ﷺ وآل بيته.',
+    descriptionEn: 'Resting place of over 10,000 Companions and family members of the Prophet (pbuh).',
+    adviceAr: 'تفتح للزيارة بعد صلاة الفجر وبعد صلاة العصر للرجال.',
+    adviceEn: 'Open for male visitors after Fajr and Asr prayers.'
+  },
+  {
+    id: 'mount-uhud',
+    city: 'madinah',
+    nameAr: 'جبل أحد ومقبرة شهداء أحد',
+    nameEn: 'Mount Uhud & Martyrs Cemetery',
+    category: 'landmark',
+    latitude: 24.5020,
+    longitude: 39.6120,
+    descriptionAr: 'الجبل الذي قال عنه النبي ﷺ: «أُحُدٌ جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ»، وموقع غزوة أحد ومقبرة حمزة بن عبد المطلب.',
+    descriptionEn: 'Mountain loved by the Prophet (pbuh), site of Battle of Uhud and Sayyid al-Shuhada Hamza.',
+    adviceAr: 'يمكن صعود جبل الرماة لرؤية أرض الميدان بوضوح.',
+    adviceEn: 'You can climb the Archers\' Hill to view the historical battlefield.'
+  },
+  {
+    id: 'quba-mosque',
+    city: 'madinah',
+    nameAr: 'مسجد قباء (أول مسجد أُسس على التقوى)',
+    nameEn: 'Quba Mosque',
+    category: 'landmark',
+    latitude: 24.4390,
+    longitude: 39.6170,
+    descriptionAr: 'أول مسجد بني في الإسلام، قال ﷺ: «من تطهر في بيته ثم أتى مسجد قباء فصلى فيه صلاة كان له كأجر عمرة».',
+    descriptionEn: 'First mosque built in Islam. Praying 2 Rak\'ahs here equals the reward of Umrah.',
+    adviceAr: 'يرتبط بالمسجد النبوي عبر درب السنة المشاة المشجر الجميل.',
+    adviceEn: 'Connected to Prophet\'s Mosque via the pleasant pedestrian Sunnah Trail.'
+  },
+  {
+    id: 'qiblatayn-mosque',
+    city: 'madinah',
+    nameAr: 'مسجد القبلتين',
+    nameEn: 'Al-Qiblatayn Mosque',
+    category: 'landmark',
+    latitude: 24.4840,
+    longitude: 39.5780,
+    descriptionAr: 'المسجد الذي نزل فيه الأمر الإلهي بتحويل القبلة من بيت المقدس إلى الكعبة المشرفة أثناء الصلاة.',
+    descriptionEn: 'Historic mosque where the Qibla command changed from Jerusalem to Makkah during prayer.'
+  },
+  {
+    id: 'seven-mosques-trench',
+    city: 'madinah',
+    nameAr: 'المساجد السبعة (موقع غزوة الخندق)',
+    nameEn: 'The Seven Mosques (Battle of the Trench)',
+    category: 'landmark',
+    latitude: 24.4760,
+    longitude: 39.5930,
+    descriptionAr: 'موقع مرابطة المسلمين وحفر الخندق في الغزوة الشهيرة شمال غرب المدينة.',
+    descriptionEn: 'Historical site of the Battle of Khandaq (Trench) and Muslim encampments.'
+  },
+  {
+    id: 'station-haramain-madinah',
+    city: 'madinah',
+    nameAr: 'محطة قطار الحرمين - المدينة المنورة',
+    nameEn: 'Haramain High Speed Rail - Madinah',
+    category: 'transport',
+    latitude: 24.4600,
+    longitude: 39.6600,
+    descriptionAr: 'محطة القطار الفاخرة التي تربط المدينة المنورة بمكة المكرمة في غضون ساعتين تقريباً.',
+    descriptionEn: 'Modern high-speed rail station connecting Madinah to Makkah in ~2 hours.'
+  },
+  {
+    id: 'central-hotels-madinah',
+    city: 'madinah',
+    nameAr: 'المنطقة المركزية الشمالية والجنوبية (الفنادق)',
+    nameEn: 'Central Hotel District - Madinah',
+    category: 'hotel',
+    latitude: 24.4690,
+    longitude: 39.6100,
+    descriptionAr: 'تضم معظم فنادق ضيوف الرحمن المجاورة للساحات مع خدمات التسوق والأسواق والمطاعم.',
+    descriptionEn: 'Main hotel zone surrounding the Prophet\'s Mosque with shops and dining.'
+  },
+  {
+    id: 'health-center-madinah',
+    city: 'madinah',
+    nameAr: 'مركز الصافية الصحي للطوارئ بالمسجد النبوي',
+    nameEn: 'Al-Safiyah Emergency Health Center - Madinah',
+    category: 'health',
+    latitude: 24.4665,
+    longitude: 39.6125,
+    descriptionAr: 'رعاية صحية مجانية عاجلة متكاملة 24/7 بجوار ساحات المسجد النبوي الجنوبية.',
+    descriptionEn: 'Free 24/7 emergency healthcare center located adjacent to Madinah South Plaza.'
+  }
+];
